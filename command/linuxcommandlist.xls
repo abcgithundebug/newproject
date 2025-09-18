@@ -1,0 +1,59 @@
+ls
+
+Use: List files and directories in the current folder.
+2. cd
+
+Use: Change directory (move into another folder).
+3. cd ..
+
+Use: Move one step back (up) to the parent directory.
+4. pwd
+
+Use: Print Working Directory → shows your current location in the file system.
+
+5. touch
+
+Use: Create an empty file (or update the timestamp if the file exists).
+
+mkdir
+
+Use: Make a new directory (folder).
+
+cat
+
+Use: Display the contents of a file on the terminal.
+
+8. nano
+
+Use: Open a simple text editor inside the terminal.
+
+9. rmdir
+
+Use: Remove an empty directory.
+
+10. rm
+
+Use: Remove (delete) files or directories.
+
+
+Summary in One Line
+
+ls → list files
+
+cd → change folder
+
+cd .. → go back one folder
+
+pwd → show current location
+
+touch → create empty file
+
+mkdir → make folder
+
+cat → view file
+
+nano → edit file
+
+rmdir → remove empty folder
+
+rm → remove files/folders
